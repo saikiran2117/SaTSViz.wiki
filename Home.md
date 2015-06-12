@@ -1,0 +1,2 @@
+Welcome to the SaTSViz wiki!
+As of now QGIS has not been incorporated with any Statistical analysis tools. This plugin, called SaTSViz aims to provide QGIS an additional feature of analysis by utilising SaTScan. All input files needed for SaTScan are created by the plugin and the output files from it are read by the plugin and fed in to QGIS to visualise the analysis results. The plugin provides benefit to both the software's – an analysis tools for QGIS and a way to visualize the results given out by SaTScan.
